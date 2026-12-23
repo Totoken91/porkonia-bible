@@ -25,6 +25,7 @@ Réglées : joueur = technicien Lardware · vidéos = Claude · direction visuel
 
 | Date | Décision | Statut |
 | --- | --- | --- |
+| 23 déc. 2026 | FUN : Sofiane Douzi est le Fondateur et le Grand Maître, capitale Douzi City, comme dans le wiki et la Bible canonique v22. Tonton et Grand-Couvert restent dans GAME uniquement. Remplace, pour FUN, les lignes du 1er oct. 2026 sur Douzi secondaire, la Grande Rectification et la place de Tonton (Kenny) | Canon |
 | 1 oct. 2026 | FUN : la « Grande Rectification » (2003) explique pourquoi les anciennes notices font de Douzi le Fondateur. Capitale officielle Grand-Couvert, « Douzi City » devient le surnom populaire | Proposition |
 | 1 oct. 2026 | FUN : Douzi devient un personnage secondaire, Premier Servant de la Table ; Tonton, le Premier Convive, est ajouté comme Fondateur sans visage | Canon |
 | 1 oct. 2026 | Fusion progressive : FUN se rapproche de GAME petit à petit, jusqu'à fusionner. ChatGPT ne travaille que sur FUN et ne connaît pas le jeu | Canon |

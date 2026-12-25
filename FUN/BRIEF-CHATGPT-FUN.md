@@ -1,5 +1,7 @@
 # Brief Porkopédia — mise à jour du 1er octobre 2026
 
+> ⚠ **Ne plus coller ce brief tel quel.** Depuis le 23 déc. 2026, Sofiane Douzi est le Fondateur du FUN et la capitale est Douzi City. Tout ce qui concerne Tonton, Grand-Couvert et la Grande Rectification est périmé, dont les sections 1 et 2.
+
 > À coller tel quel dans le projet ChatGPT « PORKONIA FUN ».
 > Ce brief ne concerne que le Porkopédia actuel (porkopedia.totoken.chatgpt.site) et son univers, en français, avec les vrais personnages.
 
